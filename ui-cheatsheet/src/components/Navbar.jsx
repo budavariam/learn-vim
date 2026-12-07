@@ -192,7 +192,7 @@ export default function Navbar({
           <button
             onClick={onRecapOpen}
             className="px-2.5 py-1 rounded-lg text-xs font-medium bg-green-100 dark:bg-green-900/50 text-green-800 dark:text-green-100 hover:bg-green-200 dark:hover:bg-green-800 transition-colors"
-            title="Quick recap: flip through the core commands you don't know yet"
+            title="Quick recap: flip through the commands you don't know yet"
           >
             ⚡ Recap
           </button>

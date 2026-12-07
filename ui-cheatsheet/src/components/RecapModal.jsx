@@ -17,14 +17,27 @@ const readSetting = (key, fallback) => {
   }
 }
 
-/** Unknown cards in cheatsheet order; `core` keeps only the ★ entries. */
+// Deck order is also the `a` cycle order.
+const SCOPES = [
+  ['daily', '◆ Daily', 'Commands used in a day-to-day workflow'],
+  ['core', '★ Core', 'The core commands worth recapping'],
+  ['all', 'All', 'Every command in the cheatsheet'],
+]
+
+const inScope = {
+  daily: item => item.daily,
+  core: item => item.recap,
+  all: () => true,
+}
+
+/** Unknown cards of the chosen deck, in cheatsheet order. */
 const buildQueue = (data, knownItems, scope) =>
   data
-    .filter(item => !knownItems.has(item.id) && (scope === 'all' || item.recap))
+    .filter(item => !knownItems.has(item.id) && (inScope[scope] ?? inScope.daily)(item))
     .map(item => item.id)
 
 function init({ data, knownItems }) {
-  const scope = readSetting(SCOPE_KEY, 'core')
+  const scope = readSetting(SCOPE_KEY, 'daily')
   const queue = buildQueue(data, knownItems, scope)
   return {
     scope,
@@ -181,7 +194,10 @@ export default function RecapModal({ data, knownItems, onMarkKnown, onUnmarkKnow
       n: skipSection,
       u: undo,
       h: toggleQuiz,
-      a: () => restart(scope === 'core' ? 'all' : 'core'),
+      a: () => {
+        const index = SCOPES.findIndex(([value]) => value === scope)
+        restart(SCOPES[(index + 1) % SCOPES.length][0])
+      },
       Escape: onClose,
       q: onClose,
     }
@@ -224,14 +240,12 @@ export default function RecapModal({ data, knownItems, onMarkKnown, onUnmarkKnow
             aria-label="Recap deck"
             className="flex rounded-md bg-gray-100 p-0.5 text-xs dark:bg-gray-700"
           >
-            {[
-              ['core', '★ Core'],
-              ['all', 'All'],
-            ].map(([value, label]) => (
+            {SCOPES.map(([value, label, description]) => (
               <button
                 key={value}
                 type="button"
                 aria-pressed={scope === value}
+                title={description}
                 onClick={() => restart(value)}
                 className={`rounded-sm px-2 py-1 transition-colors ${scope === value ? 'bg-white text-gray-900 shadow-xs dark:bg-gray-900 dark:text-white' : 'text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white'}`}
               >
@@ -293,6 +307,7 @@ export default function RecapModal({ data, knownItems, onMarkKnown, onUnmarkKnow
                 <span className="truncate">{current.category}</span>
                 <span className="shrink-0">· {sectionIds.length} left here</span>
                 <span className="ml-auto shrink-0 font-mono">
+                  {current.daily && '◆ '}
                   {current.recap && '★ '}L{current.level}
                 </span>
               </p>
@@ -329,7 +344,7 @@ export default function RecapModal({ data, knownItems, onMarkKnown, onUnmarkKnow
                 {knownCount} marked known this round
               </p>
               <div className="flex justify-center gap-2">
-                {scope === 'core' && (
+                {scope !== 'all' && (
                   <button
                     type="button"
                     onClick={() => restart('all')}
@@ -391,7 +406,7 @@ export default function RecapModal({ data, knownItems, onMarkKnown, onUnmarkKnow
             <Kbd>h</Kbd> quiz
           </span>
           <span>
-            <Kbd>a</Kbd> core/all
+            <Kbd>a</Kbd> daily/core/all
           </span>
           <span>
             <Kbd>Esc</Kbd> close

@@ -9,11 +9,11 @@ source of truth. Run `pnpm generate-data` (or any `pnpm dev`/`pnpm build`) to re
 `ui-cheatsheet/src/data.json`, which both the web app and the Neovim plugin read
 at runtime.
 
-Entry format: `* LEVEL [★] - \`cmd1\`, \`cmd2\` - description`
+Entry format: `* LEVEL [★] [◆] - \`cmd1\`, \`cmd2\` - description`
 
-The optional `★` after the level marks a core command for the quick recap deck
-(`recap: true` in `data.json`). It is not part of the item id, so adding or removing it
-keeps the saved progress.
+Optional markers after the level pick the quick recap decks: `★` a core command
+(`recap: true` in `data.json`), `◆` a command used in a day-to-day workflow (`daily: true`).
+They are not part of the item id, so adding or removing them keeps the saved progress.
 
 ---
 
@@ -30,7 +30,7 @@ Live at **[budavariam.github.io/learn-vim](https://budavariam.github.io/learn-vi
 | Unknown-only mode    | Toggle to hide everything you already know.                                                                                                                                |
 | Mark all / reset     | Bulk-mark everything known, or reset to all unknown.                                                                                                                       |
 | Memorize drawer      | Alt-click a card to pin it for focused review. Drag to reorder.                                                                                                            |
-| Quick recap          | ⚡ Recap flips through the ★ core commands you don't know yet. `j` got it, `k` again, `s` know section, `n` skip section, `u` undo.                                        |
+| Quick recap          | ⚡ Recap flips through the ◆ daily, ★ core or all commands you don't know yet. `j` got it, `k` again, `s` know section, `n` skip section, `u` undo.                        |
 | Quiz game            | Flash-card quiz at `/game`.                                                                                                                                                |
 | Interactive keyboard | Visual keyboard overlay — keys colour-coded by Vim category. Toggle Ctrl/Shift for modifier combos. Filter to known/unknown/memorize. Three locale layouts (EN / HU / ES). |
 | Dark mode            | Toggle via the sun/moon button; preference is persisted.                                                                                                                   |

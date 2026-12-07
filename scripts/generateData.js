@@ -20,9 +20,9 @@ function parseMarkdownData(markdownContent) {
   const lines = markdownContent.split('\n')
 
   // Regex patterns
-  // Format: * LEVEL [★] - `cmd1`, `cmd2` - description
-  // The optional ★ marks a core command that belongs in the quick recap deck.
-  const taskRegexp = /^\s*\*\s+(\d+)(?:\s+(★))?\s+-\s+(`.*`)\s+-\s+(.*)$/
+  // Format: * LEVEL [★] [◆] - `cmd1`, `cmd2` - description
+  // Optional markers: ★ core command for the recap deck, ◆ used in a day-to-day workflow.
+  const taskRegexp = /^\s*\*\s+(\d+)((?:\s+[★◆])*)\s+-\s+(`.*`)\s+-\s+(.*)$/
   // Fallback for entries without a level number (backwards-compatible)
   const taskRegexpNoLevel = /^\s*\*\s+(`.*`)\s+-\s+(.*)$/
   const categoryRegexp = /^##\s(.*)$/
@@ -56,7 +56,9 @@ function parseMarkdownData(markdownContent) {
       item.id = generateId(item)
       item.level = level
       // Like level, kept out of the id so marking an entry does not reset its progress.
-      if (taskMatch && taskMatch[2]) item.recap = true
+      const markers = taskMatch ? taskMatch[2] : ''
+      if (markers.includes('★')) item.recap = true
+      if (markers.includes('◆')) item.daily = true
       result.push(item)
     } else {
       const categoryMatch = categoryRegexp.exec(line)

@@ -53,7 +53,8 @@
       "h"
     ],
     "id": "1b1699bf636a",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -62,7 +63,8 @@
       "j"
     ],
     "id": "e47a5c82c865",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -71,7 +73,8 @@
       "k"
     ],
     "id": "41b422b91f9f",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -80,7 +83,8 @@
       "l"
     ],
     "id": "38729f14817f",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -117,7 +121,8 @@
     ],
     "id": "76b4b6684acd",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -136,7 +141,8 @@
     ],
     "id": "0f807296462e",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -173,7 +179,8 @@
     ],
     "id": "0d91583f2bf8",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -192,7 +199,8 @@
     ],
     "id": "1ea49a3ab075",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -202,7 +210,8 @@
     ],
     "id": "ab8198b97931",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -212,7 +221,8 @@
     ],
     "id": "fa0f368d35ca",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -222,7 +232,8 @@
     ],
     "id": "06301c0d17da",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -250,7 +261,8 @@
     ],
     "id": "7a49572fe6e1",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -260,7 +272,8 @@
     ],
     "id": "0c7bb9bf550d",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -279,7 +292,8 @@
     ],
     "id": "2db4e1c9417f",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -289,7 +303,8 @@
     ],
     "id": "65598dca12da",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -299,7 +314,8 @@
     ],
     "id": "352d97c8e944",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -327,7 +343,8 @@
     ],
     "id": "745e0eabfd7d",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -346,7 +363,8 @@
     ],
     "id": "c938a1f66bc3",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -355,7 +373,8 @@
       "{"
     ],
     "id": "7c58b5942806",
-    "level": 3
+    "level": 3,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -383,7 +402,8 @@
     ],
     "id": "9e001619107a",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -447,7 +467,8 @@
     ],
     "id": "50c214083200",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -457,7 +478,8 @@
     ],
     "id": "db29bc279d4d",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -467,7 +489,8 @@
     ],
     "id": "04787d9eb23e",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cursor movement",
@@ -521,7 +544,8 @@
       "i"
     ],
     "id": "3a20556dbb75",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -531,7 +555,8 @@
     ],
     "id": "996e549ca656",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -541,7 +566,8 @@
     ],
     "id": "77fb3215fa01",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -551,7 +577,8 @@
     ],
     "id": "92b23595895b",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -561,7 +588,8 @@
     ],
     "id": "0a1df80d3cbf",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -571,7 +599,8 @@
     ],
     "id": "fdafd1797cc7",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -589,7 +618,8 @@
       "Esc"
     ],
     "id": "4f67d4849636",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Insert mode, inserting/appending text",
@@ -654,7 +684,8 @@
     ],
     "id": "098c3bf8d4f6",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -673,7 +704,8 @@
     ],
     "id": "3caad1b4ff16",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -701,7 +733,8 @@
     ],
     "id": "2e8bba5c789e",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -712,7 +745,8 @@
     ],
     "id": "9315312b068c",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -722,7 +756,8 @@
     ],
     "id": "fb0095c117fb",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -731,7 +766,8 @@
       "cw"
     ],
     "id": "61f3ed52fcd8",
-    "level": 2
+    "level": 2,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -768,7 +804,8 @@
     ],
     "id": "d5a5f370e59f",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -796,7 +833,8 @@
     ],
     "id": "a628156e12c2",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -815,7 +853,8 @@
     ],
     "id": "21ea54f7b5f1",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -825,7 +864,8 @@
     ],
     "id": "b51412f2df33",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -834,7 +874,8 @@
       "<<"
     ],
     "id": "8899cbe3278e",
-    "level": 3
+    "level": 3,
+    "daily": true
   },
   {
     "category": "Editing",
@@ -955,7 +996,8 @@
     ],
     "id": "595b9f96f536",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Marking text (visual mode)",
@@ -965,7 +1007,8 @@
     ],
     "id": "ef509160599b",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Marking text (visual mode)",
@@ -985,7 +1028,8 @@
     ],
     "id": "4725ff77daec",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Marking text (visual mode)",
@@ -1132,7 +1176,8 @@
     ],
     "id": "7c789a3bfd4d",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Text objects",
@@ -1153,7 +1198,8 @@
     ],
     "id": "4a25793c1eea",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Text objects",
@@ -1164,7 +1210,8 @@
     ],
     "id": "f8c981c1fe61",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Text objects",
@@ -1195,7 +1242,8 @@
     ],
     "id": "c19b7b167b06",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Text objects",
@@ -1215,7 +1263,8 @@
       "a}"
     ],
     "id": "6b2906bbf00a",
-    "level": 3
+    "level": 3,
+    "daily": true
   },
   {
     "category": "Text objects",
@@ -1283,7 +1332,8 @@
     ],
     "id": "822fd4338b28",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Registers",
@@ -1292,7 +1342,8 @@
       "\"+p"
     ],
     "id": "dc9cfd80fe69",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Registers",
@@ -1312,7 +1363,8 @@
     ],
     "id": "9eb4ffb1dae3",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Marks",
@@ -1378,7 +1430,8 @@
     ],
     "id": "1fa795f10141",
     "level": 7,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Macros",
@@ -1397,7 +1450,8 @@
     ],
     "id": "01b238fa249c",
     "level": 7,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Macros",
@@ -1417,7 +1471,8 @@
     ],
     "id": "b4221ae791e0",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1454,7 +1509,8 @@
     ],
     "id": "51bbb705a45f",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1464,7 +1520,8 @@
     ],
     "id": "fae5440d0002",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1474,7 +1531,8 @@
     ],
     "id": "242c4ce7eba9",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1492,7 +1550,8 @@
       "diw"
     ],
     "id": "fdc0e5dbead7",
-    "level": 3
+    "level": 3,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1501,7 +1560,8 @@
       "dw"
     ],
     "id": "baed9bf23d8c",
-    "level": 2
+    "level": 2,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1512,7 +1572,8 @@
     ],
     "id": "2ed5c5b97242",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1522,7 +1583,8 @@
     ],
     "id": "c97729def9d2",
     "level": 1,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1532,7 +1594,8 @@
     ],
     "id": "ecec2c82ac0c",
     "level": 5,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Cut and paste",
@@ -1551,7 +1614,8 @@
     ],
     "id": "70b26bb2bb52",
     "level": 0,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Exiting",
@@ -1572,7 +1636,8 @@
     ],
     "id": "41202c7741d8",
     "level": 0,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Exiting",
@@ -1581,7 +1646,8 @@
       ":q"
     ],
     "id": "611b132efdaa",
-    "level": 0
+    "level": 0,
+    "daily": true
   },
   {
     "category": "Exiting",
@@ -1592,7 +1658,8 @@
     ],
     "id": "78e8eb6cd5c0",
     "level": 0,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Exiting",
@@ -1622,7 +1689,8 @@
     ],
     "id": "28612e1b3ee8",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1650,7 +1718,8 @@
     ],
     "id": "13201c8ede84",
     "level": 2,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1659,7 +1728,8 @@
       "N"
     ],
     "id": "5f1067ac1298",
-    "level": 2
+    "level": 2,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1687,7 +1757,8 @@
     ],
     "id": "9b5336199c20",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1707,7 +1778,8 @@
     ],
     "id": "214298f2e87b",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1717,7 +1789,8 @@
     ],
     "id": "8b44147d280e",
     "level": 3,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search and replace",
@@ -1764,7 +1837,8 @@
     ],
     "id": "7aceedfb2f81",
     "level": 6,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Search in multiple files",
@@ -1783,7 +1857,8 @@
     ],
     "id": "c0eab233627b",
     "level": 6,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Vim for programmers",
@@ -1793,7 +1868,8 @@
     ],
     "id": "306d350c61a9",
     "level": 5,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Vim for programmers",
@@ -2008,7 +2084,8 @@
     ],
     "id": "b210740e0163",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Working with multiple files",
@@ -2048,7 +2125,8 @@
     ],
     "id": "94984e73dea1",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Working with multiple files",
@@ -2067,7 +2145,8 @@
       ":bd"
     ],
     "id": "6643d75cb741",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Working with multiple files",
@@ -2088,7 +2167,8 @@
     ],
     "id": "f7a5f3f964a5",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Working with multiple files",
@@ -2107,7 +2187,8 @@
     ],
     "id": "99db921c4b1e",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Working with multiple files",
@@ -2269,7 +2350,8 @@
     ],
     "id": "3d9c187d7fa8",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2279,7 +2361,8 @@
     ],
     "id": "72e5715206af",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2289,7 +2372,8 @@
     ],
     "id": "eecb920ce667",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2317,7 +2401,8 @@
     ],
     "id": "57de3f620fd5",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2326,7 +2411,8 @@
       "ctrl-wl"
     ],
     "id": "8cba53a610a5",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2335,7 +2421,8 @@
       "ctrl-wj"
     ],
     "id": "9a83c3d3c7ad",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2344,7 +2431,8 @@
       "ctrl-wk"
     ],
     "id": "b14526ae4242",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2371,7 +2459,8 @@
       "ctrl-w="
     ],
     "id": "25499ad00214",
-    "level": 5
+    "level": 5,
+    "daily": true
   },
   {
     "category": "Split window",
@@ -2403,7 +2492,8 @@
     ],
     "id": "11d65645ee79",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Tabs",
@@ -2424,7 +2514,8 @@
     ],
     "id": "c150136f4667",
     "level": 4,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Tabs",
@@ -2435,7 +2526,8 @@
       ":tabp"
     ],
     "id": "2bb7fde67a22",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Tabs",
@@ -2464,7 +2556,8 @@
       ":tabclose"
     ],
     "id": "a2ea378a808c",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Tabs",
@@ -2633,7 +2726,8 @@
       ":"
     ],
     "id": "ce794513cd84",
-    "level": 4
+    "level": 4,
+    "daily": true
   },
   {
     "category": "Folding",
@@ -2643,7 +2737,8 @@
     ],
     "id": "7ff66b348d9a",
     "level": 5,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Folding",
@@ -2689,7 +2784,8 @@
     ],
     "id": "b991d35532f4",
     "level": 5,
-    "recap": true
+    "recap": true,
+    "daily": true
   },
   {
     "category": "Folding",
