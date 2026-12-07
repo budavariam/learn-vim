@@ -20,8 +20,9 @@ function parseMarkdownData(markdownContent) {
   const lines = markdownContent.split('\n')
 
   // Regex patterns
-  // Format: * LEVEL - `cmd1`, `cmd2` - description
-  const taskRegexp = /^\s*\*\s+(\d+)\s+-\s+(`.*`)\s+-\s+(.*)$/
+  // Format: * LEVEL [★] - `cmd1`, `cmd2` - description
+  // The optional ★ marks a core command that belongs in the quick recap deck.
+  const taskRegexp = /^\s*\*\s+(\d+)(?:\s+(★))?\s+-\s+(`.*`)\s+-\s+(.*)$/
   // Fallback for entries without a level number (backwards-compatible)
   const taskRegexpNoLevel = /^\s*\*\s+(`.*`)\s+-\s+(.*)$/
   const categoryRegexp = /^##\s(.*)$/
@@ -34,7 +35,7 @@ function parseMarkdownData(markdownContent) {
 
     if (taskMatch || taskMatchNoLevel) {
       // Parse answers
-      let answersString = taskMatch ? taskMatch[2] : taskMatchNoLevel[1]
+      let answersString = taskMatch ? taskMatch[3] : taskMatchNoLevel[1]
       answersString = answersString.replace(/```/g, '').replace(/``/g, '')
 
       const answers = answersString.split(', ').map(answer => {
@@ -46,7 +47,7 @@ function parseMarkdownData(markdownContent) {
       })
 
       const level = taskMatch ? parseInt(taskMatch[1], 10) : 0
-      const question = taskMatch ? taskMatch[3] : taskMatchNoLevel[2]
+      const question = taskMatch ? taskMatch[4] : taskMatchNoLevel[2]
       const item = {
         category: currentCategory,
         question: question,
@@ -54,6 +55,8 @@ function parseMarkdownData(markdownContent) {
       }
       item.id = generateId(item)
       item.level = level
+      // Like level, kept out of the id so marking an entry does not reset its progress.
+      if (taskMatch && taskMatch[2]) item.recap = true
       result.push(item)
     } else {
       const categoryMatch = categoryRegexp.exec(line)

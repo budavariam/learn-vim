@@ -66,6 +66,10 @@ export default function InfoModal({ onClose }) {
                   'Memorize drawer',
                   'Alt-click a card to pin it to the Memorize list for focused review. Drag to reorder.',
                 ],
+                [
+                  'Quick recap',
+                  '⚡ Recap flips through the ★ core commands you have not marked known. j = got it, k = again, s = know the whole section, n = skip section, u = undo. Switch to all commands or quiz mode (keys hidden) in the header.',
+                ],
                 ['Quiz game', 'Flash-card quiz at /game — tests recall across all commands.'],
                 [
                   'Interactive keyboard',

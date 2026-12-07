@@ -12,6 +12,7 @@ import ChunkErrorBoundary from './components/ChunkErrorBoundary'
 // Modals are only needed on demand (the keyboard one pulls in react-simple-keyboard).
 const KeyboardModal = lazy(() => import('./components/KeyboardModal'))
 const InfoModal = lazy(() => import('./components/InfoModal'))
+const RecapModal = lazy(() => import('./components/RecapModal'))
 
 const options = {
   includeScore: true,
@@ -81,6 +82,7 @@ const initialState = {
   isMemoryModalOpen: false,
   isKeyboardOpen: false,
   isInfoOpen: false,
+  isRecapOpen: false,
   showUnknownOnly: false,
   levelRange: [0, 9],
   isTocOpen: false,
@@ -121,6 +123,15 @@ function reducer(state, action) {
       return { ...state, isKeyboardOpen: action.payload }
     case 'SET_INFO_OPEN':
       return { ...state, isInfoOpen: action.payload }
+    case 'SET_RECAP_OPEN':
+      return { ...state, isRecapOpen: action.payload }
+    case 'MARK_KNOWN':
+      return { ...state, knownItems: new Set([...state.knownItems, ...action.payload]) }
+    case 'UNMARK_KNOWN': {
+      const newSet = new Set(state.knownItems)
+      action.payload.forEach(id => newSet.delete(id))
+      return { ...state, knownItems: newSet }
+    }
     case 'SET_SECTION_FILTER':
       // payload: array of selected category strings, or null to clear
       if (!action.payload || action.payload.length === 0)
@@ -172,6 +183,7 @@ function App() {
     isMemoryModalOpen,
     isKeyboardOpen,
     isInfoOpen,
+    isRecapOpen,
     showUnknownOnly,
     levelRange,
     isTocOpen,
@@ -334,6 +346,7 @@ function App() {
         onKeyboardOpen={() => dispatch({ type: 'SET_KEYBOARD_OPEN', payload: true })}
         onMemorizeOpen={() => dispatch({ type: 'SET_MEMORY_MODAL_OPEN', payload: true })}
         onInfoOpen={() => dispatch({ type: 'SET_INFO_OPEN', payload: true })}
+        onRecapOpen={() => dispatch({ type: 'SET_RECAP_OPEN', payload: true })}
         search={search}
         onSearchChange={v => dispatch({ type: 'SET_SEARCH', payload: v })}
         showUnknownOnly={showUnknownOnly}
@@ -718,6 +731,16 @@ function App() {
               knownItems={knownItems}
               memoryItemIds={memoryItemIds}
               onClose={() => dispatch({ type: 'SET_KEYBOARD_OPEN', payload: false })}
+            />
+          )}
+
+          {isRecapOpen && (
+            <RecapModal
+              data={preparedData}
+              knownItems={knownItems}
+              onMarkKnown={ids => dispatch({ type: 'MARK_KNOWN', payload: ids })}
+              onUnmarkKnown={ids => dispatch({ type: 'UNMARK_KNOWN', payload: ids })}
+              onClose={() => dispatch({ type: 'SET_RECAP_OPEN', payload: false })}
             />
           )}
 

@@ -8,6 +8,7 @@ export default function Navbar({
   onKeyboardOpen,
   onMemorizeOpen,
   onInfoOpen,
+  onRecapOpen,
   // search — rendered in navbar on desktop only
   search,
   onSearchChange,
@@ -189,6 +190,14 @@ export default function Navbar({
           </a>
 
           <button
+            onClick={onRecapOpen}
+            className="px-2.5 py-1 rounded-lg text-xs font-medium bg-green-100 dark:bg-green-900/50 text-green-800 dark:text-green-100 hover:bg-green-200 dark:hover:bg-green-800 transition-colors"
+            title="Quick recap: flip through the core commands you don't know yet"
+          >
+            ⚡ Recap
+          </button>
+
+          <button
             onClick={onKeyboardOpen}
             className={iconBtn}
             title="Interactive keyboard view"
@@ -334,6 +343,18 @@ export default function Navbar({
             </svg>
             Vimtutor
           </a>
+          <button
+            onClick={() => {
+              onRecapOpen()
+              close()
+            }}
+            className={menuRow}
+          >
+            <span className="w-5 shrink-0 text-center" aria-hidden="true">
+              ⚡
+            </span>
+            Quick recap
+          </button>
           <button
             onClick={() => {
               onKeyboardOpen()
